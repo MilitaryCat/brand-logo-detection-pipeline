@@ -1,0 +1,9 @@
+*.pt
+*.pth
+*.xlsx
+*.xls
+*.pkl
+*.tmp
+__pycache__/
+project.json
+compat_keywords.json
