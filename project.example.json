@@ -1,0 +1,14 @@
+{
+  "name": "Example_Brand_Project",
+  "model_file": "logo_detector.pt",
+  "conf": 0.25,
+  "imgsz": 960,
+  "image_col": 2,
+  "batch": 500,
+  "ocr": {
+    "brands": "BRAND_A, BRAND_B",
+    "exclude": "совместим, аналог, реплика",
+    "normalize_ocr": true,
+    "box_pad": 0.15
+  }
+}

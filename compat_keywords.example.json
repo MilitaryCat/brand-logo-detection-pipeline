@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "threshold": 0.82,
+  "roots": [
+    "совместим",
+    "подход",
+    "аналог",
+    "замен",
+    "неоригинал",
+    "compatible",
+    "replacement"
+  ],
+  "phrases": [
+    "для модели",
+    "подходит для",
+    "совместим с",
+    "compatible with",
+    "replacement for"
+  ]
+}
