@@ -34,8 +34,8 @@ Excel (URLs)
 ```text
 ├── detect_logo_yolo.py              # Основной CLI-движок детекции, OCR и CLIP-дедупликации
 ├── YOLO_Detector_Colab.ipynb        # Интерактивный ноутбук для запуска на Google Colab (T4)
-│── project.example.json         # Шаблон конфигурации проекта
-│── compat_keywords.example.json # Шаблон словаря для фильтрации совместимых товаров
+│── project.example.json             # Шаблон конфигурации проекта
+│── compat_keywords.example.json     # Шаблон словаря для фильтрации совместимых товаров
 ├── requirements.txt                 # Зависимости Python
 └── .gitignore                       # Исключение весов моделей (.pt), чекпоинтов и Excel-файлов
 ```
