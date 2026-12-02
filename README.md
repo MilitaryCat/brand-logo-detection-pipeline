@@ -33,10 +33,9 @@ Excel (URLs)
 
 ```text
 ├── detect_logo_yolo.py              # Основной CLI-движок детекции, OCR и CLIP-дедупликации
-├── logo_detector_colab.ipynb        # Интерактивный ноутбук для запуска на Google Colab (T4)
-├── configs/
-│   ├── project.example.json         # Шаблон конфигурации проекта
-│   └── compat_keywords.example.json # Шаблон словаря для фильтрации совместимых товаров
+├── YOLO_Detector_Colab.ipynb        # Интерактивный ноутбук для запуска на Google Colab (T4)
+│── project.example.json         # Шаблон конфигурации проекта
+│── compat_keywords.example.json # Шаблон словаря для фильтрации совместимых товаров
 ├── requirements.txt                 # Зависимости Python
 └── .gitignore                       # Исключение весов моделей (.pt), чекпоинтов и Excel-файлов
 ```
@@ -46,7 +45,7 @@ Excel (URLs)
 ## Способ 1: Запуск в Google Colab (Рекомендуемый)
 
 1. Создайте на Google Диск папку `AI Logo Detector/YOLO/` и загрузите туда файл `detect_logo_yolo.py`.
-2. Откройте `logo_detector_colab.ipynb` в Google Colab и выберите среду выполнения **T4 GPU**.
+2. Откройте `YOLO_Detector_Colab.ipynb` в Google Colab и выберите среду выполнения **T4 GPU**.
 3. Запустите ячейки по порядку:
    * **Шаг 1–2:** Проверка GPU и монтирование Google Drive.
    * **Шаг 3:** Интерактивное создание или выбор проекта (ноутбук сам создаст папку `projects/<Имя>/`, сгенерирует `project.json` и предложит загрузить веса `.pt`).
