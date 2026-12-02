@@ -1,3 +1,4 @@
+[![Open In Colab](https://google.com)](https://google.com)
 # Brand Logo Detection & Verification Pipeline (YOLO + EasyOCR + CLIP)
 
 Пайплайн для автоматического поиска логотипов брендов на изображениях товаров из Excel-выгрузок, верификации текста и семантической дедупликации. Поддерживает запуск как в **Google Colab (GPU T4)** с управлением проектами на Google Drive, так и локально через CLI.
